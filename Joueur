@@ -1,0 +1,14 @@
+
+
+@Getter @Setter @AllArgsConstructor
+@Entity
+public class Joueur{
+
+    @ID
+    @GeneratedVa
+    private Long id ;
+
+
+
+
+}
